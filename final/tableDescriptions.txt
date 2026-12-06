@@ -1,0 +1,7 @@
+The item table contains several items from the game, if they were purchased, how many there are, and where/how to get them through foreign keys.
+The biomes table has several of the different locations, how many rooms are in each, and what items there are by foreign key.
+The shops table lists different shops, how many items they have, if they still have items, and how much it would cost to buy them out. We then use item and biome name as foreign to see where the shop belong and what it sells
+The stats table tracks different stats, the count according to said stat, and whether or not it is a completed stat. It pulls from achievement and item for some stats.
+The enemies table just has a list of enemies with their health, drops, and how many have been killed. It pulls item and biome to see what they drop and where they spawn.
+The quest table has several quests that you would encounter in the game, a brief description, and then references item, biome, enemy, and achievement. This is to see what you need to have, where you need to be, what you need to kill, or what you need to complete.
+The achievements table contains the name, rarity, and competition. It also uses item, enemy, and biome name to determine where you need to be, what you need to kill, or have. 
