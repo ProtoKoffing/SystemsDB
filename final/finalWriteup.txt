@@ -1,0 +1,38 @@
+Query 1
+A manual insertion of data into the quests table.
+
+Query 2
+Joins biomes and enemies and groups it all by biome. Count gives us the enemy types in the biome, avg gives us the average health, sum gives us our total kills, and having keeps only biomes with enemies. It is then sorted by kills. This is so you can easily get all biome information at once.
+
+Query 3
+Inner joins quests and achievements and then left joins enemies. The WHERE statement keeps only completed achievements. It should give the quest, description, achievement, rarity, health, and biome. This way you know which achievements you've completed.
+
+Query 4
+Joins shops and items, and limits it to items that have been bought. It groups it by shop, COUNT giving us the item types bought and SUM counting total uunits bought. Then the total cost is shown. This allows you to see which shops are almost sold out.
+
+Query 5
+No joining, groups by rarity and counts how many in each rarity. It only counts completed achievements. We then calculate that vs the uncompleted to get our completion percent. This way you can see how much you have left to do.
+
+
+Table 1
+The item table contains several items from the game, if they were purchased, how many there are, and where/how to get them through foreign keys.
+
+Table 2
+The biomes table has several of the different locations, how many rooms are in each, and what items there are by foreign key.
+
+Table 3
+The shops table lists different shops, how many items they have, if they still have items, and how much it would cost to buy them out. We then use item and biome name as foreign to see where the shop belong and what it sells
+
+Table 4
+The stats table tracks different stats, the count according to said stat, and whether or not it is a completed stat. It pulls from achievement and item for some stats.
+
+Table 5
+The enemies table just has a list of enemies with their health, drops, and how many have been killed. It pulls item and biome to see what they drop and where they spawn.
+
+Table 6
+The quest table has several quests that you would encounter in the game, a brief description, and then references item, biome, enemy, and achievement. This is to see what you need to have, where you need to be, what you need to kill, or what you need to complete.
+
+Table 7
+The achievements table contains the name, rarity, and competition. It also uses item, enemy, and biome name to determine where you need to be, what you need to kill, or have. 
+
+I designed the tables in a way that they are all dependant on eachother for a deeper connection of information. Because of how the foreign keys are used you can answer nearly every question about any of the topics the tables cover. If fully filled out with all items and everything else in the game it would be a great repository of information. I kept naming conventions simple, and whenever I knew a column would be a foreign key it's name started with the table it belonged to. A big challenge was working around the errors from using SQL generation from the ERD. Overall, I think this represents Hollow Knight and the games contents well.
