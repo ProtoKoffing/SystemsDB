@@ -1,0 +1,15 @@
+item_id,item_name,purchased,amount,biome_name,enemy_name,shop_name
+1,Map,Y,1,,,Iselda
+2,Quill,Y,1,,,Iselda
+3,Mothwing Cloak,N,1,Greenpath,,
+4,Mantis Claws,N,1,Fungal Wastes,Mantis Lords,
+5,Crystal Dash,N,1,Crystal Peaks,,
+6,Isma's Tear,N,1,Royal Waterways,,
+7,Hunter's Journal,N,1,Greenpath,,
+8,Simple Key,Y,4,,,Sly
+9,Collector's Map,N,1,Love House,The Collector,
+10,Delicate Flower,N,0,Resting Grounds,,
+11,Mask Shard,Y,3,,,Sly
+12,Salubra's Blessing,N,0,Forgotton Crossroads,,Salubra
+13,Grubberfly's Elegy,N,1,Forgotton Crossroads,,
+14,Rancid Egg,Y,4,,,Tuk

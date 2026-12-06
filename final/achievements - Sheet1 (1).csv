@@ -1,0 +1,10 @@
+achievement_id,achievement_name,achievement_rarity,completed,item_name,enemy_name,biome_name
+1,Charmed,Common,T,,,
+2,Obsession,Rare,T,,The Collector,
+3,Protected,Common,F,Mask Shard,,
+4,Warrior,Rare,T,,,Colosseum of Fools
+5,Respect,Rare,T,,Mantis Lords,
+6,Steel Soul,Epic,F,,,
+7,Solace,Rare,F,Delicate Flower,,
+8,Passing of an Age,Epic,T,,,Howling Cliffs
+9,Embrace the Void,Legendary,F,,,

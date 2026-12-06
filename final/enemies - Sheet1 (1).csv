@@ -1,0 +1,14 @@
+enemy_id,enemy_name,health,drops,amount_killed,item_name,biome_name
+1,Squit,10,5 Geo,24,,Greenpath
+2,Armoured Squit,40,N/A,3,,Colosseum of Fools
+3,Death Loodle,45,N/A,6,,Colosseum of Fools
+4,The Collector,800,Collector's Map,1,Collector's Map,Love House
+5,Husk Guard,70,45 Geo,43,,Forgotten Crossroads
+6,Fungoon,15,6 Geo,20,,Fog Canyon
+7,Heavy Sentry,35,10 Geo,14,,City Of Tears
+8,Flukemarm,350,Flukenest,0,Flukenest,Royal Waterways
+9,Stalking Devout,100,43 Geo,8,,Resting Grounds
+10,Hive Soldier,65,15 Geo,12,,The Hive
+11,Revek,9999,n/a,0,,Spirits Glade
+12,Crawlid,8,2 Geo,34,,Forgotten Crossroads
+13,Mantis Lords,530,Mantis Claw,1,Mantis Claw,Fungal Wastes

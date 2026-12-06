@@ -1,0 +1,16 @@
+biome_id,biome_name,room_count,discovered,enemies_spawn,item_name,stat_name
+1,Howling Cliffs,4,T,T,Map,
+2,Crystal Peaks,19,T,T,,CDash Aquired
+3,Dirtmouth,1,T,F,,
+4,Forgotten Crossroads,15,T,T,Map,
+5,Greenpath,26,T,T,Map,Dash Aquired
+6,Resting Grounds,4,F,T,Map,Essence Collected
+7,Fog Canyon,6,F,T,Map,
+8,Fungal Wastes,27,T,T,,Claw Aquired
+9,City Of Tears,23,F,T,,
+10,Kingdoms Edge,16,T,T,Map,
+11,Love House,1,T,T,,
+12,Royal Waterways,16,F,T,Map,
+13,Colosseum of Fools,3,F,T,Map,
+14,Spirits Glade,1,T,F,Map,
+15,The Hive,6,F,T,,

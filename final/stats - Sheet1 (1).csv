@@ -1,0 +1,13 @@
+stat_id,stat_name,count,complete,achievement_name,item_name
+1,Completion %,87,F,,
+2,Enemies Killed,168,T,,Hunter's Journal
+3,Dash Aquired,1,T,,Mothwing Cloak
+4,Claw Aquired,1,T,,Mantis Claw
+5,CDash Aquired,1,T,,Crystal Dash
+6,Essence Collected,1500,F,,
+7,Godhome Unlocked,0,T,,
+8,Maps Collected,6,F,,Map
+9,Grubs Collected,24,F,,Collector's Map
+10,Time Played,7,F,,
+11,Game Complete,0,F,Embrace The Void,
+12,Charms Collected,22,F,Charmed,

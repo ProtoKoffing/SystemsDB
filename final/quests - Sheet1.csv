@@ -1,0 +1,10 @@
+quest_id,quest_name,quest_desc,item_name,biome_name,enemy_name,achievement_name
+1,Forgotton Arena,Defeat the Forgotton Knight,,Forgotten Crossroads,,
+2,Protector of Hallownest,Defeat Hornet ,Mothwing Cloak,Greenpath,,
+3,Triple Threat,Defeat Mantis Lords,Mantis Claw,Fungal Wastes,Mantis Lords,Respect
+4,Grubfather,Collect all the grubs,Grubberfly's Elegy,Forgotten Crossroads,,
+5,Freeing Souls,Defeat the Collector,Collector's Map,Love House,The Collector,Obsession
+6,Love so Toxic,Find Isma,Isma's Tear,Royal Waterways,,
+7,True Hunter,Complete the Hunters Journal,Hunter's Journal,Greenpath,,
+8,Mourner's Solace,Deliver the Delicate Flower to the grave,Delicate Flower,,,Solace
+9,A World Reborn,Defeat Absolute Radiance,,,,Embrace the Void
